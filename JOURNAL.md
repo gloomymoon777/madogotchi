@@ -33,6 +33,13 @@ yay!
 
 **total time spent: 3hr**
 
+# December 21: github cleanup and pcb ordering
+I spent some time organizing the github and ordering pcbs! 
+<img width="838" height="343" alt="Screenshot 2026-12-21 at 8 19 20 PM" src="https://github.com/user-attachments/assets/4d0437e3-4d15-4b64-a503-ba588140f8ea" />
+
+
+**total time spent: 45 min**
+
 
 
 
