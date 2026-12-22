@@ -10,6 +10,6 @@ pcb:\
 
 
 BOM:<br>
-| item | link | unit price | amount | total | running total | 
+| item | link | unit price | amount | total (+shipping) | running total | 
 | --- | --- | --- | --- | --- | --- |
-| PCB | n/a | __ | x1 | $$ | $$ | 
+| PCB | n/a | $3.20 | x1 | $6.50 | $6.50 | 
