@@ -9,7 +9,7 @@ pcb:\
 <img width="475" height="634" alt="Screenshot 2026-12-21 at 7 51 20 PM" src="https://github.com/user-attachments/assets/e7391e22-c1db-429c-9c77-b007917daf08" />
 
 
-BOM:\
+BOM:<br>
 | item | link | unit price | amount | total | running total | 
 | --- | --- | --- | --- | --- | --- |
 | PCB | n/a | __ | x1 | $$ | $$ | 
