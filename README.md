@@ -3,10 +3,10 @@ madoka soul gem tamagotchi!! created for hc uplink by following the tamagotchi t
 feed your soul gem grief seeds + snacks and defeat witch labyrinths to prevent your gem from becoming a witch :D 
 
 3d model:\
-<img width="641" height="525" alt="image" src="https://github.com/user-attachments/assets/34baa2f3-c71f-48fa-95e6-1fdd8587f8ca" />
+<img width="517" height="407" alt="image" src="https://github.com/user-attachments/assets/69e796f9-79fe-4635-acdc-e4ee79c78b47" />
 
 pcb:\
-<img width="475" height="634" alt="Screenshot 2026-12-21 at 7 51 20 PM" src="https://github.com/user-attachments/assets/e7391e22-c1db-429c-9c77-b007917daf08" />
+<img width="376" height="562" alt="Screenshot 2026-12-22 at 5 04 56 PM" src="https://github.com/user-attachments/assets/92b397f8-dad2-4b63-a8dc-20dad2265108" />
 
 
 BOM:<br>
