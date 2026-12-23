@@ -41,6 +41,28 @@ I spent some time organizing the github and ordering pcbs!
 **total time spent: 45 min**
 
 
+# December 22: redoing like everything cuz i messed up!! 
+
+Ok so apparently you were supposed to choose the XIAO DIP SMD model but my dumbahh chose XIAO SMD so! when i tried to assign the 3d models on kicad the holes didn't align!!!111 nice one!!!! 
+
+anyway i spent SO long trying to figure out what went wrong. when I realized I then spent a long time trying to figure out how to actually get the right footprint because my mac hates me, and then updating the routing TWICE because the first update had issues with the overlapping pads not being counted as the same connection. i hope this was all worth it bc that was genuinely more maddening than the entirety of ap physics c and im not even exaggerating and ik the 3d modeling part is gonna be worse omg wtf bye how do people do ts
+
+ok i still have to update the jlcpcb order and all the files on github but here s what it looks like now :D the 3d model works at least yay
+
+<img width="678" height="548" alt="Screenshot 2026-12-22 at 4 53 51 PM" src="https://github.com/user-attachments/assets/1a1bff16-1ec0-48a4-b851-4588fc733553" />
+<img width="474" height="626" alt="Screenshot 2026-12-22 at 4 53 15 PM" src="https://github.com/user-attachments/assets/5727b19c-2cf3-4f8c-9a74-318d5c884ca8" />
+
+
+**total time spent: 2hr**
+
+
+
+
+
+
+
+
+
 
 
 
