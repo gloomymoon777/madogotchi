@@ -41,7 +41,7 @@ I spent some time organizing the github and ordering pcbs!
 **total time spent: 45 min**
 
 
-# December 22: redoing like everything cuz i messed up!! 
+# December 22: redoing like everything bc i messed up!! 
 
 Ok so apparently you were supposed to choose the XIAO DIP SMD model but my dumbahh chose XIAO SMD so! when i tried to assign the 3d models on kicad the holes didn't align!!!111 nice one!!!! 
 
@@ -54,6 +54,21 @@ ok i still have to update the jlcpcb order and all the files on github but here 
 
 
 **total time spent: 2hr**
+
+
+
+# December 22: case 
+
+this took so long and its still kinda ugly but its like cute ugly yk. also now that its in 3d it unfortunately looks like something else but its too late for me to care LMFAO anyway im really bad at fusion and i tried to make my own design for the button part but it looked ugly so i just referenced the design in the tutorial! 
+
+i hope it looks better irl.. but yay anyway im just glad i could even make a case bc it took too many crashouts + cursing at fusion!1
+
+<img width="818" height="493" alt="image" src="https://github.com/user-attachments/assets/940858a3-696b-4762-86c0-b1790a6c57bd" />
+
+**total time spent: 3hr** 
+oh and the hours real im just that slow haha. 
+
+
 
 
 
