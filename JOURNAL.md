@@ -68,6 +68,15 @@ i hope it looks better irl.. but yay anyway im just glad i could even make a cas
 **total time spent: 3hr** 
 oh and the hours real im just that slow haha. 
 
+# december 25: firmware!
+
+ok i took a break and im back!! i just finished the firmware :D I modified a pixel image of homura i found on pinterest so I made those the sprites. I also laid out the hunger/happiness/energy bars and the buttons asw. it actually looks like a real tamagotchi yay! I might make the ui better later and also add the death cutscene for the witch transformation but im lwk too lazy and will update that once I actually put it together! but yayyy im so happy lol it WAS worth the crashout in the end :>
+
+
+<img width="368" height="182" alt="Screenshot 2026-12-25 at 3 21 48 PM" src="https://github.com/user-attachments/assets/9521218c-8a57-4aa3-bab4-3708843d519f" />
+-> mockup of the layout when asleep!
+
+
 
 
 
