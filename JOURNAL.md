@@ -77,8 +77,7 @@ ok i took a break and im back!! i just finished the firmware :D I modified a pix
 -> mockup of the layout when asleep!
 
 
-
-
+**total time spent: 2.5hr**
 
 
 
