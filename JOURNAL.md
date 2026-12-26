@@ -80,7 +80,7 @@ ok i took a break and im back!! i just finished the firmware :D I modified a pix
 **total time spent: 2.5hr**
 
 
-
+**grand total time spent: 16.25 hr**
 
 
 
