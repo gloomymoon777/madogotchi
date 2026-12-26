@@ -1,7 +1,7 @@
 item, link, unit price, amount, total (+shipping), running total
 PCB, n/a, $3.20, x1, $6.50, $6.50
 XIAO, https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html,$5.39,x1,$11.15,$17.65
-0.96" OLED,https://www.lcsc.com/product-detail/C5248080.html,$2.23,x1,$2.23,$19.88
+0.96in OLED,https://www.lcsc.com/product-detail/C5248080.html,$2.23,x1,$2.23,$19.88
 buttons,https://www.lcsc.com/product-detail/C2888493.html,$0.01,x3 (MOQ 50),$0.01,$19.89
 buzzer,https://www.lcsc.com/product-detail/C49246964.html,$0.30 (from previous prices - out of stock rn),x1 (MOQ 10),$0.30,$20.19
 ,,,,lcsc shipping: $8.75,$28.94
